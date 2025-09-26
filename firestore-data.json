@@ -1,0 +1,20 @@
+{
+  "clubs": [
+    {
+      "name": "Coding Club",
+      "leaderId": "UID_1",
+      "members": [
+        { "id": "stu1", "name": "Alice" },
+        { "id": "stu2", "name": "Bob" }
+      ]
+    },
+    {
+      "name": "Robotics Club",
+      "leaderId": "UID_2",
+      "members": [
+        { "id": "stu3", "name": "Charlie" },
+        { "id": "stu4", "name": "David" }
+      ]
+    }
+  ]
+}
